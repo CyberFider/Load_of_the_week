@@ -1,5 +1,4 @@
 # Load_of_the_week
-a group school project about parsing a site, analyzing and making some graphics on VScode
 ```markdown
 # Загрузка недели
 
