@@ -1,0 +1,202 @@
+[
+  {
+    "name": "География",
+    "day": 0,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Англиский",
+    "day": 0,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Информатика",
+    "day": 0,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Физика",
+    "day": 0,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Физ-ра",
+    "day": 1,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Спец.мат",
+    "day": 1,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "ВиС",
+    "day": 1,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Математика",
+    "day": 1,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Физика",
+    "day": 2,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "История",
+    "day": 2,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "АиСД",
+    "day": 2,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Русский",
+    "day": 2,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Программирование",
+    "day": 3,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Русский",
+    "day": 3,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Литература",
+    "day": 3,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Алгебра",
+    "day": 3,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Информатика",
+    "day": 3,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Химия",
+    "day": 4,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Англиский",
+    "day": 4,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "География",
+    "day": 4,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Биология",
+    "day": 4,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Алгебра",
+    "day": 4,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Литература",
+    "day": 5,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "История",
+    "day": 5,
+    "hours": 1,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  },
+  {
+    "name": "Геометрия",
+    "day": 5,
+    "hours": 2,
+    "start": 9.0,
+    "type": "lecture",
+    "complexity": "mid"
+  }
+]
